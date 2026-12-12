@@ -31,15 +31,20 @@ export function toScryfallUrl(url: string | undefined): string | null {
 }
 
 /**
- * Builds an ordered, deduplicated dual-CDN candidate list for a card image:
- * 1. Exact printing on 17Landscapes (Cloudflare CDN, fast .webp)
- * 2. Exact printing on Scryfall (fallback if printing not yet mirrored on 17Landscapes)
- * 3. Canonical card art on 17Landscapes (if printing differs from canonical)
- * 4. Canonical card art on Scryfall
+ * Builds an ordered, deduplicated dual-CDN candidate list for a card image.
+ *
+ * Default order (Scryfall primary, 17Landscapes mirror as fallback):
+ * 1. Exact printing on Scryfall
+ * 2. Exact printing on the 17Landscapes mirror
+ * 3. Canonical card art on Scryfall, then on the mirror (if printing differs)
+ *
+ * When `preferMirror` is true (Scryfall has been failing repeatedly this session),
+ * the mirror is tried first so we stop hammering a host that is rejecting us.
  */
 export function buildCardImageCandidates(
   primaryUrl: string,
-  canonicalFallbackUrl?: string
+  canonicalFallbackUrl?: string,
+  preferMirror = false
 ): string[] {
   const candidates: string[] = [];
   const pushUnique = (u: string | null | undefined) => {
@@ -48,14 +53,20 @@ export function buildCardImageCandidates(
     }
   };
 
-  pushUnique(to17LandscapesUrl(primaryUrl));
-  pushUnique(toScryfallUrl(primaryUrl));
-  pushUnique(primaryUrl);
+  const pushPair = (url: string) => {
+    if (preferMirror) {
+      pushUnique(to17LandscapesUrl(url));
+      pushUnique(toScryfallUrl(url));
+    } else {
+      pushUnique(toScryfallUrl(url));
+      pushUnique(to17LandscapesUrl(url));
+    }
+    pushUnique(url);
+  };
 
+  pushPair(primaryUrl);
   if (canonicalFallbackUrl && canonicalFallbackUrl !== primaryUrl) {
-    pushUnique(to17LandscapesUrl(canonicalFallbackUrl));
-    pushUnique(toScryfallUrl(canonicalFallbackUrl));
-    pushUnique(canonicalFallbackUrl);
+    pushPair(canonicalFallbackUrl);
   }
 
   return candidates;
