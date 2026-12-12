@@ -1,0 +1,98 @@
+name: 12-Hour 17Lands Data Pull (GitHub Pages)
+
+on:
+  schedule:
+    # Runs automatically every 12 hours (00:00 and 12:00 UTC)
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Pull mode (incremental = past 2 sets + any new set; initial = all Standard sets)"
+        required: false
+        default: "incremental"
+        type: choice
+        options:
+          - incremental
+          - initial
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "draft-pick-quiz-data-pull"
+  cancel-in-progress: false
+
+jobs:
+  pull-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Restore existing data from gh-pages (if present)
+        run: |
+          mkdir -p public/data
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages --depth=1
+            git worktree add /tmp/gh-pages origin/gh-pages
+            if [ -d /tmp/gh-pages/data ]; then
+              cp -R /tmp/gh-pages/data/. public/data/
+              echo "Restored existing data from gh-pages."
+            fi
+            git worktree remove /tmp/gh-pages --force
+          else
+            echo "No gh-pages branch yet; will perform initial backfill if catalog missing."
+          fi
+
+      - name: Pull latest 17Lands, Scryfall, and MTGJSON data
+        run: |
+          MODE="${{ github.event.inputs.mode || 'incremental' }}"
+          if [ ! -f public/data/catalog.json ]; then
+            MODE="initial"
+          fi
+          echo "Running data pull in mode: $MODE"
+          if [ "$MODE" = "initial" ]; then
+            node scripts/pull-data.mjs --initial
+          else
+            node scripts/pull-data.mjs --incremental
+          fi
+
+      - name: Prepare GitHub Pages bundle
+        run: |
+          mkdir -p dist-pages/data
+          cp -R public/data/. dist-pages/data/
+          touch dist-pages/.nojekyll
+          cat << 'EOF' > dist-pages/index.html
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8" />
+            <title>Draft Pick Quiz — Static Data Feed</title>
+            <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:3rem auto;padding:0 1rem;color:#1f2937}code{background:#f3f4f6;padding:2px 6px;border-radius:4px}</style>
+          </head>
+          <body>
+            <h1>Draft Pick Quiz — Data Feed</h1>
+            <p>Static 12-hour auto-synced 17Lands + Scryfall + MTGJSON data hosted for <strong>draftpickquiz.vercel.app</strong>.</p>
+            <ul>
+              <li><a href="./data/catalog.json"><code>./data/catalog.json</code></a></li>
+            </ul>
+          </body>
+          </html>
+          EOF
+
+      - name: Publish data to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist-pages
+          publish_branch: gh-pages
+          commit_message: "chore(data): 12h 17Lands data sync"
+          force_orphan: true
