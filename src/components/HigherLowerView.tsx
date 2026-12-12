@@ -18,6 +18,7 @@ import {
   type HigherLowerResult,
 } from "@/lib/quizLogic";
 import type { DraftFormat, HistoryEntry, QuizMetric, SetDataset } from "@/lib/types";
+import { CardArtImage } from "./CardArtImage";
 
 interface HigherLowerViewProps {
   dataset: SetDataset;
@@ -311,11 +312,10 @@ export function HigherLowerView({
       >
         {/* Pure Card Artwork — ALL verdicts & stats sit cleanly ON TOP of the card */}
         <div className="relative w-full overflow-hidden rounded-[4.75%/3.4%] bg-stone-900 shadow-md">
-          <img
+          <CardArtImage
             src={imgSrc}
             alt={entry.card.name}
             className="aspect-[488/680] w-full object-cover"
-            draggable={false}
           />
 
           {/* Flip button for double-faced cards */}

@@ -30,6 +30,7 @@ import {
   type DraftDeckState,
 } from "@/lib/deckBuilder";
 import type { PackCard, SetDataset } from "@/lib/types";
+import { CardArtImage } from "./CardArtImage";
 
 export interface DraftDeckBuilderProps {
   deckState: DraftDeckState;
@@ -544,27 +545,15 @@ export function DraftDeckBuilder({
                   card.foil ? "foil-shimmer" : "",
                 ].join(" ")}
               >
-                <img
+                <CardArtImage
                   src={imgSrc}
+                  fallbackSrc={
+                    isFlipped
+                      ? dataset.cards[card.cardKey]?.backImageUrl
+                      : dataset.cards[card.cardKey]?.imageUrl
+                  }
                   alt={card.name}
                   className="aspect-[488/680] w-full object-cover"
-                  loading="lazy"
-                  draggable={false}
-                  onError={(e) => {
-                    const img = e.currentTarget;
-                    if (img.dataset.retried) return;
-                    img.dataset.retried = "1";
-                    const fallback = dataset.cards[card.cardKey]?.imageUrl;
-                    if (fallback && fallback !== img.src) {
-                      img.src = fallback;
-                    } else {
-                      setTimeout(() => {
-                        img.src = `${imgSrc}${
-                          imgSrc.includes("?") ? "&" : "?"
-                        }r=1`;
-                      }, 700);
-                    }
-                  }}
                 />
 
                 {/* Subtle Top-Left Foil & Alt-Art Treatment Badges */}
@@ -1076,16 +1065,20 @@ export function DraftDeckBuilder({
               hoveredPreview.card.foil ? "foil-shimmer" : "",
             ].join(" ")}
           >
-            <img
+            <CardArtImage
               src={
                 flippedIds[hoveredPreview.card.instanceId] &&
                 hoveredPreview.card.backImageUrl
                   ? hoveredPreview.card.backImageUrl
                   : hoveredPreview.card.imageUrl
               }
+              fallbackSrc={
+                flippedIds[hoveredPreview.card.instanceId]
+                  ? dataset.cards[hoveredPreview.card.cardKey]?.backImageUrl
+                  : dataset.cards[hoveredPreview.card.cardKey]?.imageUrl
+              }
               alt={hoveredPreview.card.name}
               className="aspect-[488/680] w-full object-cover"
-              draggable={false}
             />
             {(hoveredPreview.card.foil || hoveredPreview.card.treatment) && (
               <div className="absolute top-1.5 left-1.5 flex flex-wrap gap-1">

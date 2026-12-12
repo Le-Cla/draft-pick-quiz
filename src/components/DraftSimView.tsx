@@ -17,6 +17,7 @@ import {
   type DraftDeckState,
 } from "@/lib/deckBuilder";
 import { DraftDeckBuilder } from "./DraftDeckBuilder";
+import { CardArtImage } from "./CardArtImage";
 import {
   advanceDraftPod,
   createDraftPod,
@@ -608,8 +609,13 @@ export function DraftSimView({
                       card.foil ? "foil-shimmer" : "",
                     ].join(" ")}
                   >
-                    <img
+                    <CardArtImage
                       src={imgSrc}
+                      fallbackSrc={
+                        isFlipped
+                          ? dataset.cards[card.cardKey]?.backImageUrl
+                          : dataset.cards[card.cardKey]?.imageUrl
+                      }
                       alt={card.name}
                       className={[
                         "aspect-[488/680] w-full object-cover transition-[opacity,filter] duration-150",
@@ -617,21 +623,6 @@ export function DraftSimView({
                           ? "opacity-40 grayscale-[45%]"
                           : "",
                       ].join(" ")}
-                      loading="lazy"
-                      draggable={false}
-                      onError={(e) => {
-                        const img = e.currentTarget;
-                        if (img.dataset.retried) return;
-                        img.dataset.retried = "1";
-                        const fallback = dataset.cards[card.cardKey]?.imageUrl;
-                        if (fallback && fallback !== img.src) {
-                          img.src = fallback;
-                        } else {
-                          setTimeout(() => {
-                            img.src = `${imgSrc}${imgSrc.includes("?") ? "&" : "?"}r=1`;
-                          }, 700);
-                        }
-                      }}
                     />
 
                     {/* Top-Left Foil & Alt-Art Treatment Badges */}
