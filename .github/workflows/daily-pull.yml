@@ -69,6 +69,7 @@ jobs:
         run: |
           mkdir -p dist-pages/data
           cp -R public/data/. dist-pages/data/
+          cp vercel.json dist-pages/vercel.json
           touch dist-pages/.nojekyll
           cat << 'EOF' > dist-pages/index.html
           <!doctype html>
