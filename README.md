@@ -17,25 +17,6 @@ A self-contained **Magic: The Gathering Limited** winrate & draft trainer powere
   - Every 12 hours, GitHub Actions refreshes the past 2 sets, detects and pulls any newly released Standard set (with day-1 Scryfall fallback → automatic MTGJSON upgrade once published), and detects newly added formats (`QuickDraft`) without any manual intervention.
 - **Dark Mode (default) & Light Mode**, plus in-memory per-configuration **Performance History**.
 
----
-
-## Deploying to Vercel (`draftpickquiz.vercel.app`) + GitHub Pages
-
-1. **Push this repository to GitHub (`main` starts with zero data files).**
-2. **Run the initial GitHub Action & enable GitHub Pages:**
-   - Go to **Actions → 12-Hour 17Lands Data Pull (GitHub Pages) → Run workflow** (`mode: initial`).
-   - Go to **Settings → Pages** → Source: **Deploy from a branch** → branch **`gh-pages`**, folder **`/ (root)`**.
-   - Your auto-synced JSON feed is live at `https://<your-username>.github.io/<your-repo>/data`.
-3. **Connect the GitHub repo to Vercel:**
-   - Import the repo in Vercel and name the project **`draftpickquiz`** (`draftpickquiz.vercel.app`).
-   - Add one Environment Variable in Vercel:
-     ```
-     NEXT_PUBLIC_DATA_BASE_URL=https://<your-username>.github.io/<your-repo>/data
-     ```
-   - Deploy! All data is served statically from GitHub Pages with zero Vercel serverless function calls or timeouts.
-
----
-
 ## Running Locally
 
 ```bash
