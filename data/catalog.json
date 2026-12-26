@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "lastPullAt": "2026-12-26T17:36:35.000Z",
+  "sets": [
+    {
+      "code": "TRK",
+      "scryfallCode": "trk",
+      "name": "Star Trek",
+      "releasedAt": "2026-11-13",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/trk.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-26T17:36:33.950Z"
+    },
+    {
+      "code": "FRA",
+      "scryfallCode": "fra",
+      "name": "Reality Fracture",
+      "releasedAt": "2026-10-02",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/fra.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-26T17:36:34.996Z"
+    },
+    {
+      "code": "HOB",
+      "scryfallCode": "hob",
+      "name": "The Hobbit",
+      "releasedAt": "2026-08-14",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/hob.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:37.018Z"
+    },
+    {
+      "code": "MSH",
+      "scryfallCode": "msh",
+      "name": "Marvel Super Heroes",
+      "releasedAt": "2026-06-26",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/msh.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:37.862Z"
+    },
+    {
+      "code": "SOS",
+      "scryfallCode": "sos",
+      "name": "Secrets of Strixhaven",
+      "releasedAt": "2026-04-24",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/sos.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:38.781Z"
+    },
+    {
+      "code": "TMT",
+      "scryfallCode": "tmt",
+      "name": "Teenage Mutant Ninja Turtles",
+      "releasedAt": "2026-03-06",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/tmt.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:39.603Z"
+    },
+    {
+      "code": "ECL",
+      "scryfallCode": "ecl",
+      "name": "Lorwyn Eclipsed",
+      "releasedAt": "2026-01-23",
+      "releaseYear": 2026,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/ecl.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:40.448Z"
+    },
+    {
+      "code": "TLA",
+      "scryfallCode": "tla",
+      "name": "Avatar: The Last Airbender",
+      "releasedAt": "2025-11-21",
+      "releaseYear": 2025,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/tla.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:41.345Z"
+    },
+    {
+      "code": "EOE",
+      "scryfallCode": "eoe",
+      "name": "Edge of Eternities",
+      "releasedAt": "2025-08-01",
+      "releaseYear": 2025,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/eoe.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:42.393Z"
+    },
+    {
+      "code": "FIN",
+      "scryfallCode": "fin",
+      "name": "Final Fantasy",
+      "releasedAt": "2025-06-13",
+      "releaseYear": 2025,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/fin.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:43.305Z"
+    },
+    {
+      "code": "TDM",
+      "scryfallCode": "tdm",
+      "name": "Tarkir: Dragonstorm",
+      "releasedAt": "2025-04-11",
+      "releaseYear": 2025,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/tdm.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:44.336Z"
+    },
+    {
+      "code": "DFT",
+      "scryfallCode": "dft",
+      "name": "Aetherdrift",
+      "releasedAt": "2025-02-14",
+      "releaseYear": 2025,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/dft.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:45.107Z"
+    },
+    {
+      "code": "FDN",
+      "scryfallCode": "fdn",
+      "name": "Foundations",
+      "releasedAt": "2024-11-15",
+      "releaseYear": 2024,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/fdn.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:46.080Z"
+    },
+    {
+      "code": "DSK",
+      "scryfallCode": "dsk",
+      "name": "Duskmourn: House of Horror",
+      "releasedAt": "2024-09-27",
+      "releaseYear": 2024,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/dsk.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:47.186Z"
+    },
+    {
+      "code": "BLB",
+      "scryfallCode": "blb",
+      "name": "Bloomburrow",
+      "releasedAt": "2024-08-02",
+      "releaseYear": 2024,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/blb.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:48.180Z"
+    },
+    {
+      "code": "OTJ",
+      "scryfallCode": "otj",
+      "name": "Outlaws of Thunder Junction",
+      "releasedAt": "2024-04-19",
+      "releaseYear": 2024,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/otj.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:49.555Z"
+    },
+    {
+      "code": "MKM",
+      "scryfallCode": "mkm",
+      "name": "Murders at Karlov Manor",
+      "releasedAt": "2024-02-09",
+      "releaseYear": 2024,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/mkm.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:50.680Z"
+    },
+    {
+      "code": "LCI",
+      "scryfallCode": "lci",
+      "name": "The Lost Caverns of Ixalan",
+      "releasedAt": "2023-11-17",
+      "releaseYear": 2023,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/lci.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:51.640Z"
+    },
+    {
+      "code": "WOE",
+      "scryfallCode": "woe",
+      "name": "Wilds of Eldraine",
+      "releasedAt": "2023-09-08",
+      "releaseYear": 2023,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/woe.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:52.563Z"
+    },
+    {
+      "code": "MOM",
+      "scryfallCode": "mom",
+      "name": "March of the Machine",
+      "releasedAt": "2023-04-21",
+      "releaseYear": 2023,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/mom.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:53.572Z"
+    },
+    {
+      "code": "ONE",
+      "scryfallCode": "one",
+      "name": "Phyrexia: All Will Be One",
+      "releasedAt": "2023-02-10",
+      "releaseYear": 2023,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/one.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:54.572Z"
+    },
+    {
+      "code": "BRO",
+      "scryfallCode": "bro",
+      "name": "The Brothers' War",
+      "releasedAt": "2022-11-18",
+      "releaseYear": 2022,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/bro.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:56.744Z"
+    },
+    {
+      "code": "DMU",
+      "scryfallCode": "dmu",
+      "name": "Dominaria United",
+      "releasedAt": "2022-09-09",
+      "releaseYear": 2022,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/dmu.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:57.772Z"
+    },
+    {
+      "code": "SNC",
+      "scryfallCode": "snc",
+      "name": "Streets of New Capenna",
+      "releasedAt": "2022-04-29",
+      "releaseYear": 2022,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/snc.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:58.621Z"
+    },
+    {
+      "code": "NEO",
+      "scryfallCode": "neo",
+      "name": "Kamigawa: Neon Dynasty",
+      "releasedAt": "2022-02-18",
+      "releaseYear": 2022,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/neo.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:45:59.588Z"
+    },
+    {
+      "code": "VOW",
+      "scryfallCode": "vow",
+      "name": "Innistrad: Crimson Vow",
+      "releasedAt": "2021-11-19",
+      "releaseYear": 2021,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/vow.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:00.485Z"
+    },
+    {
+      "code": "MID",
+      "scryfallCode": "mid",
+      "name": "Innistrad: Midnight Hunt",
+      "releasedAt": "2021-09-24",
+      "releaseYear": 2021,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/mid.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:01.495Z"
+    },
+    {
+      "code": "AFR",
+      "scryfallCode": "afr",
+      "name": "Adventures in the Forgotten Realms",
+      "releasedAt": "2021-07-23",
+      "releaseYear": 2021,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/afr.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:02.285Z"
+    },
+    {
+      "code": "STX",
+      "scryfallCode": "stx",
+      "name": "Strixhaven: School of Mages",
+      "releasedAt": "2021-04-23",
+      "releaseYear": 2021,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/stx.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:03.139Z"
+    },
+    {
+      "code": "KHM",
+      "scryfallCode": "khm",
+      "name": "Kaldheim",
+      "releasedAt": "2021-02-05",
+      "releaseYear": 2021,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/khm.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:04.082Z"
+    },
+    {
+      "code": "ZNR",
+      "scryfallCode": "znr",
+      "name": "Zendikar Rising",
+      "releasedAt": "2020-09-25",
+      "releaseYear": 2020,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/znr.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:04.907Z"
+    },
+    {
+      "code": "M21",
+      "scryfallCode": "m21",
+      "name": "Core Set 2021",
+      "releasedAt": "2020-07-03",
+      "releaseYear": 2020,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/m21.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:05.852Z"
+    },
+    {
+      "code": "IKO",
+      "scryfallCode": "iko",
+      "name": "Ikoria: Lair of Behemoths",
+      "releasedAt": "2020-04-24",
+      "releaseYear": 2020,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/iko.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:07.052Z"
+    },
+    {
+      "code": "THB",
+      "scryfallCode": "thb",
+      "name": "Theros Beyond Death",
+      "releasedAt": "2020-01-24",
+      "releaseYear": 2020,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/thb.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:07.907Z"
+    },
+    {
+      "code": "ELD",
+      "scryfallCode": "eld",
+      "name": "Throne of Eldraine",
+      "releasedAt": "2019-10-04",
+      "releaseYear": 2019,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/eld.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:08.848Z"
+    },
+    {
+      "code": "M20",
+      "scryfallCode": "m20",
+      "name": "Core Set 2020",
+      "releasedAt": "2019-07-12",
+      "releaseYear": 2019,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/m20.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:10.055Z"
+    },
+    {
+      "code": "WAR",
+      "scryfallCode": "war",
+      "name": "War of the Spark",
+      "releasedAt": "2019-05-03",
+      "releaseYear": 2019,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/war.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:10.881Z"
+    },
+    {
+      "code": "RNA",
+      "scryfallCode": "rna",
+      "name": "Ravnica Allegiance",
+      "releasedAt": "2019-01-25",
+      "releaseYear": 2019,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/rna.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:11.855Z"
+    },
+    {
+      "code": "GRN",
+      "scryfallCode": "grn",
+      "name": "Guilds of Ravnica",
+      "releasedAt": "2018-10-05",
+      "releaseYear": 2018,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/grn.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:12.773Z"
+    },
+    {
+      "code": "M19",
+      "scryfallCode": "m19",
+      "name": "Core Set 2019",
+      "releasedAt": "2018-07-13",
+      "releaseYear": 2018,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/m19.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:13.935Z"
+    },
+    {
+      "code": "DOM",
+      "scryfallCode": "dom",
+      "name": "Dominaria",
+      "releasedAt": "2018-04-27",
+      "releaseYear": 2018,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/dom.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:14.703Z"
+    },
+    {
+      "code": "RIX",
+      "scryfallCode": "rix",
+      "name": "Rivals of Ixalan",
+      "releasedAt": "2018-01-19",
+      "releaseYear": 2018,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/rix.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:15.518Z"
+    },
+    {
+      "code": "KTK",
+      "scryfallCode": "ktk",
+      "name": "Khans of Tarkir",
+      "releasedAt": "2014-09-26",
+      "releaseYear": 2014,
+      "iconSvgUri": "https://svgs.scryfall.io/sets/ktk.svg?1797829200",
+      "formats": [
+        "PremierDraft",
+        "QuickDraft"
+      ],
+      "hasData": true,
+      "collationSource": "mtgjson",
+      "updatedAt": "2026-12-12T21:46:16.378Z"
+    }
+  ]
+}
